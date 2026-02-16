@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- SISTEMA DE DISEÑO CASA ÇUINA --- */
+
+@layer components {
+  /* Botón "Siguiente" / "Elegir Fecha" */
+  .btn-next {
+    @apply bg-[#1e293b] text-white px-6 py-3 rounded-full font-bold text-[10px] uppercase tracking-[0.15em]
+           flex items-center justify-center transition-all hover:bg-[#0F172A]
+           disabled:opacity-30 disabled:cursor-not-allowed shadow-md active:scale-95;
+  }
+
+  /* Botón "Confirmar Reserva" / "Cotizar" (El Dorado) */
+  .btn-confirm {
+    @apply bg-[#C27B2E] text-white px-6 py-3 rounded-full font-bold text-[10px] uppercase tracking-[0.15em]
+           flex items-center justify-center gap-2 hover:bg-[#B06F29] shadow-lg transition-all
+           disabled:opacity-30 disabled:cursor-not-allowed active:scale-95;
+  }
+
+  /* El enlace de "Volver" / "Regresar" */
+  .back-link {
+    @apply text-[#64748b] text-[10px] font-medium tracking-wider hover:text-[#1e293b]
+           transition-colors flex items-center gap-2 p-2;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Utilitario extra para tracking */
+.tracking-ultra-wide {
+  letter-spacing: 0.3em;
+}
